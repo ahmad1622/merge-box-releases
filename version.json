@@ -1,7 +1,7 @@
 {
-  "version": 38,
-  "bundleUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v38/bundle-38.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v38/merge-box-38.apk",
+  "version": 39,
+  "bundleUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v39/bundle-39.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v39/merge-box-39.apk",
   "minNative": 0,
-  "notes": "27"
+  "notes": "28"
 }
