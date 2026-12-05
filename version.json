@@ -1,7 +1,8 @@
 {
-  "version": 40,
-  "bundleUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v40/bundle-40.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v40/merge-box-40.apk",
+  "version": 41,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-41.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v41/bundle-41.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v41/merge-box-41.apk",
   "minNative": 0,
-  "notes": ""
+  "notes": "29"
 }
