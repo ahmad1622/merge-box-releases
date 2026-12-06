@@ -1,8 +1,8 @@
 {
-  "version": 50,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-50.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v50/bundle-50.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v50/merge-box-50.apk",
+  "version": 51,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-51.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v51/bundle-51.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v51/merge-box-51.apk",
   "minNative": 50,
-  "notes": "36"
+  "notes": "بهبود تجربه کاربری"
 }
