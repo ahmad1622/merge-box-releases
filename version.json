@@ -1,8 +1,8 @@
 {
-  "version": 46,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-46.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v46/bundle-46.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v46/merge-box-46.apk",
+  "version": 47,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-47.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v47/bundle-47.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v47/merge-box-47.apk",
   "minNative": 46,
-  "notes": "32"
+  "notes": "33"
 }
