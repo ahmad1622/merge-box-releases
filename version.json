@@ -1,8 +1,8 @@
 {
-  "version": 54,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-54.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v54/bundle-54.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v54/merge-box-54.apk",
-  "minNative": 50,
+  "version": 55,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-55.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v55/bundle-55.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v55/merge-box-55.apk",
+  "minNative": 55,
   "notes": "بهبود تجربه کاربری و رفع باگ ها"
 }
