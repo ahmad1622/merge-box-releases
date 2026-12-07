@@ -1,8 +1,8 @@
 {
-  "version": 51,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-51.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v51/bundle-51.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v51/merge-box-51.apk",
+  "version": 52,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-52.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v52/bundle-52.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v52/merge-box-52.apk",
   "minNative": 50,
-  "notes": "بهبود تجربه کاربری"
+  "notes": "رفع باگ ها و افزایش پیشوند SI"
 }
