@@ -1,8 +1,8 @@
 {
-  "version": 60,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-60.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v60/bundle-60.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v60/merge-box-60.apk",
+  "version": 61,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-61.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v61/bundle-61.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v61/merge-box-61.apk",
   "minNative": 55,
-  "notes": "افزایش جذابیت"
+  "notes": "افزایش جذابیت 2"
 }
