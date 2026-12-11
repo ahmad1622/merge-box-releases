@@ -1,8 +1,8 @@
 {
-  "version": 63,
-  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-63.zip",
-  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v63/bundle-63.zip",
-  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v63/merge-box-63.apk",
+  "version": 64,
+  "bundleUrl": "https://raw.githubusercontent.com/ahmad1622/merge-box-releases/main/bundles/bundle-64.zip",
+  "bundleUrlAlt": "https://github.com/ahmad1622/merge-box-releases/releases/download/v64/bundle-64.zip",
+  "apkUrl": "https://github.com/ahmad1622/merge-box-releases/releases/download/v64/merge-box-64.apk",
   "minNative": 55,
-  "notes": "افزایش جذابیت"
+  "notes": "کاهش قیمت ها و افزایش درآمد سکه"
 }
